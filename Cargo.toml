@@ -1,0 +1,14 @@
+[package]
+name = "ThreeDrraft"
+version = "26.11.28001"
+edition = "2021"
+description = "3Draft rust version by hexawer"
+license = "MIT"
+authors = ["Vívó Péter"]
+repository = "https://github.com/Pengeszikra/3Drraft"
+homepage = "https://tuskek-gyokerek.petervivo.chatgpt.site/"
+readme = "README.md"
+keywords = ["3D", "3Dengine", "hexawer", "3Draft", "spi3derr"]
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[dependencies]
